@@ -1,0 +1,49 @@
+== which residues are the two far ends? ==
+  longest CA-CA: P64 to G424 = 237.7 A  (pLDDT 85 and 80)
+  ordered 54-454         max CA-CA  237.7 A = 23.8 nm
+  69-454                 max CA-CA  236.0 A = 23.6 nm
+  first helix to end     max CA-CA  233.8 A = 23.4 nm
+  repeat core 142-384    max CA-CA  174.1 A = 17.4 nm
+  core + C term          max CA-CA  214.6 A = 21.5 nm
+
+== helix packing: number of CA pairs closer than 10 A ==
+          H1    H2    H3    H4    H5    H6    H7    H8    H9   H10   H11
+   H1      -    23    38     0     0     0     0     0     0     0     0
+   H2     23     -    78     0     0     0     0     0     0     0     0
+   H3     38    78     -    39    73     0     0     0     0     0     0
+   H4      0     0    39     -    26     0     0     0     0     0     0
+   H5      0     0    73    26     -    33    68     0     0     0     0
+   H6      0     0     0     0    33     -    26     0     0     0     0
+   H7      0     0     0     0    68    26     -    32    35     0     0
+   H8      0     0     0     0     0     0    32     -    20     0     0
+   H9      0     0     0     0     0     0    35    20     -     0     0
+  H10      0     0     0     0     0     0     0     0     0     -   146
+  H11      0     0     0     0     0     0     0     0     0   146     -
+
+== is the exposed conserved patch repeated once per unit? ==
+  equivalent positions found by superimposing the repeats:
+
+  R1 E169:
+    R1: E169  rel.SASA  61.5%  exposed neighbours 12  K/R  3  D/E  1  [DRRR]
+    R2: R247  rel.SASA  49.7%  exposed neighbours 16  K/R  3  D/E  2  [DERRR]
+    R3: A324  rel.SASA  43.2%  exposed neighbours 10  K/R  3  D/E  3  [DEEKKR]
+
+  R1 W224:
+    R1: W224  rel.SASA  41.1%  exposed neighbours 11  K/R  5  D/E  2  [DEKKRRR]
+    R2: no equivalent in the alignment
+    R3: no equivalent in the alignment
+
+  R2 D271: equivalent in R1 = Q194 (rel.SASA 56.1%)
+    R1: Q194  rel.SASA  56.1%  exposed neighbours  7  K/R  2  D/E  0  [KR]
+    R2: D271  rel.SASA  43.2%  exposed neighbours  5  K/R  0  D/E  1  [D]
+    R3: E349  rel.SASA  52.4%  exposed neighbours 12  K/R  3  D/E  2  [DDRRR]
+
+  R2 K287: equivalent in R1 = R210 (rel.SASA 63.3%)
+    R1: R210  rel.SASA  63.3%  exposed neighbours  8  K/R  2  D/E  2  [DERR]
+    R2: K287  rel.SASA  65.3%  exposed neighbours  8  K/R  2  D/E  2  [DERR]
+    R3: D363  rel.SASA  63.2%  exposed neighbours  9  K/R  3  D/E  2  [EEKKR]
+
+== arginine/lysine density along the surface, per repeat ==
+  R1: exposed K/R at R164, R177, K196, R203, R210
+  R2: exposed K/R at R217, K218, K225, R231, R236, R247, R262, R280, K287, R291
+  R3: exposed K/R at K294, K327, K342, R356, K367

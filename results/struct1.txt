@@ -1,0 +1,54 @@
+== identity check ==
+residues in model : 454  (numbered 1-454)
+UniProt sequence  : 454
+sequence identical: True
+numbering continuous: True
+occupancies present : [1.0]
+
+== pLDDT ==
+mean 87.03   min 33.56 (res 12)   max 98.62
+  >90     310   68.3%
+  70-90    77   17.0%
+  50-70    26    5.7%
+  <=50     41    9.0%
+
+mean pLDDT by region:
+  N tail 1-68       55.27   min  33.6  frac<70 0.78
+  linker 69-142     93.56   min  79.0  frac<70 0.00
+  U1 143-228        96.64   min  89.8  frac<70 0.00
+  U2 229-306        96.79   min  92.2  frac<70 0.00
+  U3 307-384        93.46   min  78.9  frac<70 0.00
+  C tail 385-454    81.12   min  40.9  frac<70 0.20
+
+runs of pLDDT < 70 (length >= 3):
+    1- 53  len  53  mean  45.6  seq MRGPPRGVRGADMTTSEPGGATPKPTPRPTPHPTPRPVPRPSRVAPVVAAAPS
+  391-399  len   9  mean  63.0  seq PTGGVDPEA
+  450-454  len   5  mean  56.0  seq LEKRR
+
+== secondary structure from phi/psi ==
+helix 71.6%   extended 5.1%   other 23.3%
+
+helices (length >= 5):
+  H1    87-114  len  28  pLDDT  94.3
+  H2   119-134  len  16  pLDDT  96.4
+  H3   142-190  len  49  pLDDT  96.6
+  H4   195-211  len  17  pLDDT  97.5
+  H5   217-267  len  51  pLDDT  97.2
+  H6   272-288  len  17  pLDDT  96.8
+  H7   294-341  len  48  pLDDT  96.2
+  H8   348-365  len  18  pLDDT  91.5
+  H9   370-389  len  20  pLDDT  92.1
+  H10  397-422  len  26  pLDDT  84.6
+  H11  426-453  len  28  pLDDT  82.6
+
+extended segments (length >= 3): 60-62, 68-72
+
+SS string (60/line, starting at residue 1):
+    1 ---EE--E--E--------E-----------------------------------HHH-E
+   61 EE-H---EEEEEHH-EE---EE----HHHHHHHHHHHHHHHHHHHHHHHHHHHH----HH
+  121 HHHHHHHHHHHHHH---EE--HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH
+  181 HHHHHHHHHH----HHHHHHHHHHHHHHHHH-E---HHHHHHHHHHHHHHHHHHHHHHHH
+  241 HHHHHHHHHHHHHHHHHHHHHHHHHHH----HHHHHHHHHHHHHHHHH--E--HHHHHHH
+  301 HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH----HEHHHHHHHHHHHHH
+  361 HHHHH--E-HHHHHHHHHHHHHHHHHHHH-------HHHHHHHHHHHHHHHHHHHHHHHH
+  421 HH---HHHHHHHHHHHHHHHHHHHHHHHHHHHH-

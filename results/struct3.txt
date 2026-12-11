@@ -1,0 +1,44 @@
+== structural repeats, taken from the helix pattern ==
+  R1  142-216  (75 aa)
+  R2  217-293  (77 aa)
+  R3  294-369  (76 aa)
+
+== superposition of the repeats on CA atoms ==
+  R1 vs R2:  74 CA pairs  RMSD  1.62 A   seq score    63   rotation to align 140.0 deg
+  R1 vs R3:  73 CA pairs  RMSD  3.11 A   seq score    59   rotation to align 104.6 deg
+  R2 vs R3:  76 CA pairs  RMSD  2.26 A   seq score   115   rotation to align 118.3 deg
+
+== dimensions ==
+  ordered 54-454         principal axes  236.4 x  52.6 x  25.7 A   end-to-end  187.2 A   contour    602 A straightness 0.31
+  repeat core 142-384    principal axes  174.0 x  30.6 x  18.5 A   end-to-end  160.7 A   contour    364 A straightness 0.44
+  C-terminal 385-454     principal axes   60.4 x  17.7 x  10.1 A   end-to-end   22.9 A   contour    105 A straightness 0.22
+  largest CA-CA distance in the whole model: 237.7 A (23.8 nm)
+  largest CA-CA distance, ordered part only : 237.7 A (23.8 nm)
+
+== position of each repeat's centre along the long axis of the core ==
+  R1:   -51.7 A   offset from axis   4.4 A
+  R2:    -4.2 A   offset from axis   8.0 A
+  R3:   +44.6 A   offset from axis   3.1 A
+
+== surface charge (exposed residues only, rel.SASA >= 40%) ==
+  N 1-53       exposed  52   K/R   8   D/E   2   net   +6
+  54-141       exposed  30   K/R   6   D/E   5   net   +1
+  R1 142-216   exposed  30   K/R   5   D/E   7   net   -2
+  R2 217-293   exposed  32   K/R  10   D/E   9   net   +1
+  R3 294-369   exposed  29   K/R   5   D/E  10   net   -5
+  370-454      exposed  46   K/R  18   D/E  11   net   +7
+
+== is there a basic patch? exposed K/R and D/E projected on the long axis ==
+  (axis position in A, measured from the centre of the core)
+  K/R: n= 41  range  -105.6 to  +109.9  mean  +14.5  median  +15.4
+  D/E: n= 40  range  -117.5 to  +109.9  mean  +11.8  median  +20.8
+
+== the 4 exposed conserved positions, as candidates for a functional surface ==
+  E169: rel.SASA  61.5%  axis position   -56.1 A  pLDDT 96.2
+      exposed neighbours within 12 A: Y170, D168, A172, Q166, R171, R167, A165, A173, R164, A176
+  W224: rel.SASA  41.1%  axis position   -41.2 A  pLDDT 97.8
+      exposed neighbours within 12 A: K225, D221, A222, A229, E179, K218, R217, R231, R210, A183
+  D271: rel.SASA  43.2%  axis position   +29.9 A  pLDDT 96.0
+      exposed neighbours within 12 A: T270, G273, A274, D268, A314
+  K287: rel.SASA  65.3%  axis position    +7.4 A  pLDDT 95.1
+      exposed neighbours within 12 A: A288, A284, E285, G290, R291, D281, W301, R280

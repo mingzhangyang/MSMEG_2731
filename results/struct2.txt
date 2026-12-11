@@ -1,0 +1,53 @@
+== the 8 invariant positions (identical in all 9 homologs) ==
+  pos  aa  rel.SASA%           call   pLDDT
+  145   L        0.6         buried    95.4
+  169   E       61.5        exposed    96.2
+  224   W       41.1        exposed    97.8
+  287   K       65.3        exposed    95.1
+  301   W       34.9  partly buried    97.8
+  333   K        6.0         buried    96.2
+  362   W        7.1         buried    95.6
+  366   G       32.8  partly buried    92.3
+
+== every tryptophan ==
+  pos  rel.SASA%           call   pLDDT   earlier helical-face guess
+   69       21.6  partly buried    95.6   -
+   82       16.7         buried    90.0   -
+  195       12.9         buried    96.1   ?(outside helix)
+  209        4.9         buried    97.4   -
+  224       41.1        exposed    97.8   exposed?(outside helix)
+  272       18.9         buried    94.9   -
+  286        9.2         buried    97.2   buried
+  301       34.9  partly buried    97.8   exposed
+  362        7.1         buried    95.6   buried
+  439       20.3  partly buried    89.4   -
+  442       38.8  partly buried    88.9   -
+
+== burial by region (mean relative SASA, ordered residues only) ==
+  N 1-53     mean  73.0%   buried   0/53  (0%)
+  54-68      mean  28.0%   buried   8/15  (53%)
+  69-142     mean  31.3%   buried  25/74  (34%)
+  143-228    mean  31.6%   buried  24/86  (28%)
+  229-306    mean  33.3%   buried  19/78  (24%)
+  307-384    mean  33.0%   buried  21/78  (27%)
+  385-454    mean  40.8%   buried  12/70  (17%)
+
+== do the invariant residues cluster in space? (CA-CA distances, A) ==
+           145    169    224    287    301    333    362    366
+   145     0.0   35.7   52.9   99.5  101.6  146.4  149.2  142.8
+   169    35.7    0.0   20.7   64.1   67.1  111.1  113.8  107.4
+   224    52.9   20.7    0.0   48.9   51.2   96.9   99.0   92.2
+   287    99.5   64.1   48.9    0.0   10.9   48.2   50.2   43.5
+   301   101.6   67.1   51.2   10.9    0.0   47.0   49.4   42.6
+   333   146.4  111.1   96.9   48.2   47.0    0.0    6.3    9.2
+   362   149.2  113.8   99.0   50.2   49.4    6.3    0.0    7.3
+   366   142.8  107.4   92.2   43.5   42.6    9.2    7.3    0.0
+
+  mean pairwise distance 68.4 A, min 6.3, max 149.2
+  random 8 ordered residues: 83.1 +/- 15.8 A
+  Z = -0.93  (scattered, not a single site)
+
+== buried invariant/near-invariant hydrophobics, as a folding core? ==
+  of the 28 positions conserved in >=7 of 9: 17 buried, 4 exposed
+  buried : L145, L181, W195, A230, F234, K256, L259, A263, W272, W286, F304, A307, K333, L336, W362, V368, P369
+  exposed: E169, W224, D271, K287
