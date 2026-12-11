@@ -1,0 +1,11 @@
+/root/.local/lib/python3.13/site-packages/Bio/pairwise2.py:278: BiopythonDeprecationWarning: Bio.pairwise2 has been deprecated, and we intend to remove it in a future release of Biopython. As an alternative, please consider using Bio.Align.PairwiseAligner as a replacement, and contact the Biopython developers if you still need the Bio.pairwise2 module.
+  warnings.warn(
+len 454 pI 7.07 GRAVY -0.748
+{'A': 2114.5, 'R': 1211.5, 'E': 991.2, 'D': 704.8, 'L': 638.8, 'G': 550.7, 'S': 506.6, 'T': 506.6}
+N1-68 pI 11.70 P%=25 R%=13 A%=9 net 5 GRAVY -0.88
+69-142 pI 5.54 P%=1 R%=8 A%=18 net -2 GRAVY -0.08
+143-373 pI 5.40 P%=0 R%=12 A%=24 net -5 GRAVY -0.75
+374-454 pI 9.30 P%=2 R%=16 A%=26 net 2 GRAVY -1.24
+max KD19 window 0.97 (TM threshold ~1.6)
+Cys: [260] Trp: [69, 82, 195, 209, 224, 272, 286, 301, 362, 439, 442]
+WalkerA GxxxxGK[ST]: [] P-loop [AG]....GK[ST]: []

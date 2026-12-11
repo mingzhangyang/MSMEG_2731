@@ -1,0 +1,7 @@
+N1-68 mean muH at best angle (0.3234483337581995, 95) at100: 0.313 at180: 0.199
+69-142 mean muH at best angle (0.3382583842183025, 105) at100: 0.311 at180: 0.092
+143-373 mean muH at best angle (0.30546409561684945, 105) at100: 0.293 at180: 0.198
+374-454 mean muH at best angle (0.3693432496683157, 155) at100: 0.282 at180: 0.253
+shuffled core mean muH@100: 0.241 +- 0.029
+helix-favourable segments (>=12aa): [(121, 134), (150, 190), (197, 209), (251, 268), (275, 311), (314, 364), (370, 388), (398, 454)]
+frac residues in such segments: 0.55

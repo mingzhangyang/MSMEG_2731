@@ -1,0 +1,18 @@
+periodicity power spectrum (higher = stronger repeat of hydrophobic face)
+region          per=3.50(coiled coil)  3.63(3-helix bundle)  3.67  3.90(hendecad)
+69-142         0.177 0.075 0.071 0.128   best period 3.40  Z(3.5)=1.2
+143-228 (U1)   0.171 0.134 0.120 0.150   best period 3.29  Z(3.5)=1.1
+229-306 (U2)   0.126 0.139 0.196 0.104   best period 3.72  Z(3.5)=0.0
+307-384 (U3)   0.130 0.256 0.289 0.073   best period 3.68  Z(3.5)=0.2
+385-454        0.080 0.165 0.206 0.053   best period 3.26  Z(3.5)=-0.7
+
+69-142         heptad a/d mean hydrophobicity 0.63  frame 6
+                a/d residues: LGRGATFFYLVLLGAIALLAG
+143-228 (U1)   heptad a/d mean hydrophobicity 0.09  frame 4
+                a/d residues: SLLAAERYQRLEINWALIWIEALR
+229-306 (U2)   heptad a/d mean hydrophobicity 0.08  frame 2
+                a/d residues: AFRHESSAERASWSFLWGADLF
+307-384 (U3)   heptad a/d mean hydrophobicity 0.21  frame 4
+                a/d residues: TSAAAKAEAELNRLGWGPALLI
+385-454        heptad a/d mean hydrophobicity -0.03  frame 5
+                a/d residues: IAGPADAEREARAAAWAALR

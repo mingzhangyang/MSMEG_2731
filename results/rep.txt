@@ -1,0 +1,18 @@
+top shifts [(907.0, 40), (898.0, 41), (889.0, 42), (879.0, 43), (868.0, 44), (859.0, 45)]
+shuffle mean 525.8 max 540.0
+target           40 RAAQTARKEALAAEAEDIAANSTQWKAAGDRLREILDEWRTITGLERKADDALWKRYSAA
+                  0 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query             0 RAAQTARKEALAAEAEDIAANSTQWKAAGDRLREILDEWRTITGLERKADDALWKRYSAA
+
+target          100 RETFNRRRGSHFAELDRSRVSARQAKEELCERAEALADSTDWGATSAAFRDLLAEWKAAG
+                 60 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query            60 RETFNRRRGSHFAELDRSRVSARQAKEELCERAEALADSTDWGATSAAFRDLLAEWKAAG
+
+target          160 RAAKDVDDALWQRFKAAQDTFFSARNAAHAERDAEFKANAAAKEALLAEAEKIDLSDNEA
+                120 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           120 RAAKDVDDALWQRFKAAQDTFFSARNAAHAERDAEFKANAAAKEALLAEAEKIDLSDNEA
+
+target          220 
+                180 
+query           180 
+

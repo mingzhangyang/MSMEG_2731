@@ -1,0 +1,29 @@
+mean Kyte-Doolittle over whole protein: -0.75
+
+same-helical-face test: residues at i+/-3,4,7,11 share a face on an alpha helix
+pos  res   face partners                        mean KD(face)  mean KD(off-face)
+W195  W   EINSAGLL                             +0.71         -2.14
+W224  W   TRDDYSRN                             -2.79         -0.43
+W272  W   EADSTSFL                             -0.11         -0.28
+W286  W   TFLLAGAD                             +1.18         -1.52
+W301  W   GKDDFKQF                             -1.64         +0.11
+W362  W   ALIGIGPA                             +1.75         -1.12
+
+charged/polar fraction on each Trp face (R,K,D,E,N,Q,S,T,H):
+  W195  EINSAGLL  -> 3/8 polar
+  W224  TRDDYSRN  -> 7/8 polar
+  W272  EADSTSFL  -> 5/8 polar
+  W286  TFLLAGAD  -> 2/8 polar
+  W301  GKDDFKQF  -> 5/8 polar
+  W362  ALIGIGPA  -> 0/8 polar
+
+Trp count per repeat unit and per tail:
+  N 1-68           W=0  F=1  Y=0  C=0  len=68
+  linker 69-142    W=2  F=2  Y=1  C=0  len=74
+  U1 143-228       W=3  F=0  Y=2  C=0  len=86
+  U2 229-306       W=3  F=4  Y=0  C=1  len=78
+  U3 307-384       W=1  F=3  Y=0  C=0  len=78
+  C 385-454        W=2  F=2  Y=0  C=0  len=70
+
+G..P / GxxP turn elements in each unit (candidate conserved surface turn):
+  U3  366-369  GKVP

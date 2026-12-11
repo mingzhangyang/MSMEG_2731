@@ -1,0 +1,56 @@
+== positions identical in >=7 of the covered homologs (coverage >=7) ==
+  L145  7/7   GDVDA[L]SARLS
+  E169  8/8   RAQRD[E]YRAAQ
+  L181  7/9   ARKEA[L]AAEAE
+  E186  7/9   LAAEA[E]DIAAN
+  W195  8/9   ANSTQ[W]KAAGD
+  W224  9/9   ADDAL[W]KRYSA
+  A230  8/9   KRYSA[A]RETFN
+  F234  8/9   AARET[F]NRRRG
+  K256  8/9   SARQA[K]EELCE
+  L259  7/9   QAKEE[L]CERAE
+  A263  8/9   ELCER[A]EALAD
+  S269  7/8   EALAD[S]TDWGA
+  D271  8/9   LADST[D]WGATS
+  W272  7/9   ADSTD[W]GATSA
+  W286  8/9   DLLAE[W]KAAGR
+  K287  9/9   LLAEW[K]AAGRA
+  G290  8/9   EWKAA[G]RAAKD
+  W301  8/8   VDDAL[W]QRFKA
+  F304  8/9   ALWQR[F]KAAQD
+  A307  8/9   QRFKA[A]QDTFF
+  F312  8/9   AQDTF[F]SARNA
+  K333  9/9   ANAAA[K]EALLA
+  L336  7/9   AAKEA[L]LAEAE
+  W362  9/9   VIGEK[W]DAIGK
+  G366  9/9   KWDAI[G]KVPRE
+  V368  7/9   DAIGK[V]PRERA
+  P369  7/9   AIGKV[P]RERAA
+
+== the 7 invariant/near-invariant anchors mapped onto the 3 repeat units ==
+  U1 (143-228): L145(7/7, offset 3), E169(8/8, offset 27), L181(7/9, offset 39), E186(7/9, offset 44), W195(8/9, offset 53), W224(9/9, offset 82)
+  U2 (229-306): A230(8/9, offset 2), F234(8/9, offset 6), K256(8/9, offset 28), L259(7/9, offset 31), A263(8/9, offset 35), S269(7/8, offset 41), D271(8/9, offset 43), W272(7/9, offset 44), W286(8/9, offset 58), K287(9/9, offset 59), G290(8/9, offset 62), W301(8/8, offset 73), F304(8/9, offset 76)
+  U3 (307-384): A307(8/9, offset 1), F312(8/9, offset 6), K333(9/9, offset 27), L336(7/9, offset 30), W362(9/9, offset 56), G366(9/9, offset 60), V368(7/9, offset 62), P369(7/9, offset 63)
+
+== pairwise identity, actinobacteria only vs the rest ==
+  Actinomycetota A5U683_MYCTU_H37Ra_MRA2757                 72.4% over 439 aligned
+  Actinomycetota A0A051U6Q1_MYCO_TKK01                      75.1% over 402 aligned
+  Actinomycetota A0A060JFK3_RHODOLUNA_LACICOLA              36.4% over 385 aligned
+  Actinomycetota A0A060ZP68_STREPTOMYCES_IRANENSIS          47.3% over 372 aligned
+  Actinomycetota A0A066U6P4_AMYCOLATOPSIS_RIFAMYCINICA      56.3% over 426 aligned
+  outside        A0A085BJA3_EPILITHONIMONAS_LACTIS          22.9% over 271 aligned
+  outside        A0A085ZN00_FLAVOBACTERIUM_REICHENBACHII    22.7% over 225 aligned
+  outside        A0A063Y7T6_NITRINCOLA_LACISAPONENSIS       24.6% over 301 aligned
+  outside        A7T786_NEMATOSTELLA_VECTENSIS_partial      25.8% over 233 aligned
+
+== environment of the invariant tryptophans (W224, W301, W362) ==
+  W224  ITGLERKADDAL[W]KRYSAARETFNR
+       aligned residues in homologs: WWWWWWWWW
+  W301  AGRAAKDVDDAL[W]QRFKAAQDTFFS
+       aligned residues in homologs: WWWWWWWW
+  W362  AARAALRVIGEK[W]DAIGKVPRERAA
+       aligned residues in homologs: WWWWWWWWW
+
+== what sits at the equivalent place in each unit (invariant K287, K333) ==
+  K287  AAFRDLLAEW[K]AAGRAAKDVD   homologs: KKKKKKKKK
+  K333  DAEFKANAAA[K]EALLAEAEKI   homologs: KKKKKKKKK

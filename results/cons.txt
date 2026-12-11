@@ -1,0 +1,31 @@
+homolog                                    score  alnlen  %id   ref span
+A5U683_MYCTU_H37Ra_MRA2757                  1637    439  72.4  13-453
+A0A051U6Q1_MYCO_TKK01                       1582    402  75.1  52-453
+A0A060JFK3_RHODOLUNA_LACICOLA                550    385  36.4  58-446
+A0A060ZP68_STREPTOMYCES_IRANENSIS            818    372  47.3  53-431
+A0A066U6P4_AMYCOLATOPSIS_RIFAMYCINICA       1219    426  56.3  26-453
+A0A085BJA3_EPILITHONIMONAS_LACTIS            223    271  22.9  150-422
+A0A085ZN00_FLAVOBACTERIUM_REICHENBACHII      182    225  22.7  145-372
+A0A063Y7T6_NITRINCOLA_LACISAPONENSIS         152    301  24.6  142-449
+A7T786_NEMATOSTELLA_VECTENSIS_partial        217    233  25.8  152-389
+
+== per-position conservation on A0QVX6 (coverage >=7 of 9) ==
+invariant positions (identical in every covered homolog): 8
+  145-145  L
+  169-169  E
+  224-224  W
+  287-287  K
+  301-301  W
+  333-333  K
+  362-362  W
+  366-366  G
+
+== conserved blocks: >=80%% identity, window of 5+, shown with ref context ==
+
+== coverage profile by region ==
+  N tail 1-68      mean coverage 2.0/9, positions covered>=7: 0/68, mean id there 0%
+  linker 69-142    mean coverage 5.0/9, positions covered>=7: 0/74, mean id there 0%
+  U1 143-228       mean coverage 8.7/9, positions covered>=7: 84/86, mean id there 40%
+  U2 229-306       mean coverage 8.9/9, positions covered>=7: 78/78, mean id there 48%
+  U3 307-384       mean coverage 8.8/9, positions covered>=7: 78/78, mean id there 47%
+  C tail 385-454   mean coverage 6.1/9, positions covered>=7: 38/70, mean id there 43%
